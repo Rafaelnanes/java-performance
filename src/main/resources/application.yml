@@ -1,0 +1,5 @@
+server:
+  tomcat:
+    threads:
+      max: 4
+      min-spare: 1
